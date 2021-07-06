@@ -10,3 +10,8 @@ ro.vendor.usb.pid.mtp=0x0631
 ro.vendor.usb.pid.mtp.adb=0x0632
 ro.vendor.usb.pid.ptp=0x0633
 ro.vendor.usb.pid.ptp.adb=0x0634
+
+# Volume steps
+ro.config.alarm_vol_steps=25
+ro.config.media_vol_steps=25
+ro.config.vc_call_vol_steps=25
