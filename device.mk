@@ -7,7 +7,6 @@
 $(call inherit-product, device/amazon/mt8168-common/mt8168.mk)
 
 # Dynamic Partitions
-PRODUCT_BUILD_SUPER_PARTITION := false
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
 # Shipping API level
