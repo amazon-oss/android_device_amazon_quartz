@@ -6,8 +6,16 @@
 # Inherit from the common tree
 $(call inherit-product, device/amazon/mt8168-common/mt8168.mk)
 
+# AAPT
+PRODUCT_AAPT_CONFIG := normal
+PRODUCT_AAPT_PREF_CONFIG := mdpi
+
 # Dynamic Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
+
+# Screen
+TARGET_SCREEN_HEIGHT := 1024
+TARGET_SCREEN_WIDTH := 600
 
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 30

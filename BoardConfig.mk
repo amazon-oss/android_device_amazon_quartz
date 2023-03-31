@@ -16,6 +16,9 @@ BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 BOARD_MKBOOTIMG_ARGS += --dtb_offset $(BOARD_DTB_OFFSET)
 BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 
+# Display
+TARGET_SCREEN_DENSITY := 160
+
 # Kernel
 BOARD_DTB_CFG := $(DEVICE_PATH)/kernel/dtb.cfg
 TARGET_KERNEL_DTB := mediatek/mt8168_dtbo.dtb
