@@ -52,6 +52,8 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/lib3a.flash.so': blob_fixup()
         .add_needed('liblog.so')
         .add_needed('libm.so'),
+    'vendor/lib64/libcam.hal3a.v3.so': blob_fixup()
+        .sig_replace('00 20 80 52 85 41 03 94 e8 f7 ff b0', '00 a6 81 52'),
     'vendor/lib64/libcam.utils.sensorprovider.so': blob_fixup()
         .replace_needed('libsensorndkbridge.so', 'android.hardware.sensors@1.0-convert-shared.so'),
     'vendor/lib64/libmtkcam_device3_app.so': blob_fixup()
