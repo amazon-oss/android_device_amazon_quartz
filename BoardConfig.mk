@@ -9,6 +9,7 @@ DEVICE_PATH := device/amazon/quartz
 include device/amazon/mt8168-common/BoardConfigCommon.mk
 
 # Partitions
+BOARD_PRODUCTIMAGE_MINIMAL_PARTITION_RESERVED_SIZE := true
 -include vendor/lineage/config/BoardConfigReservedSize.mk
 
 BOARD_BOOTIMAGE_PARTITION_SIZE := 33554432
