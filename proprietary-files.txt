@@ -271,7 +271,7 @@ vendor/lib64/libmtkcam_exif.so
 vendor/lib64/libmtkcam_featurepolicy.so
 vendor/lib64/libmtkcam_featureutils.so
 vendor/lib64/libmtkcam_fwkutils.so
-vendor/lib64/libmtkcam_grallocutils.so
+vendor/lib64/libmtkcam_grallocutils.so:vendor/lib64/libmtkcam_grallocutils_mtk.so
 vendor/lib64/libmtkcam_hwnode.so
 vendor/lib64/libmtkcam_hwutils.so
 vendor/lib64/libmtkcam_imgbuf.so
