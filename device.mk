@@ -54,7 +54,8 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
 # Overlays
 PRODUCT_PACKAGES += \
-    FrameworksResOverlayQuartz
+    FrameworksResOverlayQuartz \
+    WifiResOverlayQuartz
 
 # Power
 PRODUCT_COPY_FILES += \
