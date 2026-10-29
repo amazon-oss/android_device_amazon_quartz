@@ -22,7 +22,10 @@ PRODUCT_CHARACTERISTICS := tablet
 
 PRODUCT_GMS_CLIENTID_BASE := android-amazon
 
+PRODUCT_SYSTEM_PROPERTIES += \
+    ro.product.manufacturer=AMAZO
+
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="quartz-user 11 RS8338.3358N 0030132739584 amz-p,release-keys" \
-    BuildFingerprint=Amazon/quartz/quartz:11/RS8338.3358N/0030132739716:user/amz-p,release-keys \
+    BuildDesc="roselite-user 16 SL16SHIP2003 1344N amz-p,release-keys" \
+    BuildFingerprint=Amazon/roselite/roselite:16/SL16SHIP2003/1344N:user/amz-p,release-keys \
     DeviceProduct=quartz
