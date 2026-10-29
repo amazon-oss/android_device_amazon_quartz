@@ -17,9 +17,12 @@ PRODUCT_NAME := lineage_quartz
 PRODUCT_DEVICE := quartz
 PRODUCT_MANUFACTURER := Amazon
 PRODUCT_BRAND := Amazon
-PRODUCT_MODEL := Fire 7 (12th Generation)
+PRODUCT_MODEL := KFQUWI
+
+PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
+    ro.product.manufacturer=AMAZO
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="quartz-user 11 RS8338.3358N 0030132739584 amz-p,release-keys"
+    PRIVATE_BUILD_DESC="roselite-user 16 SL16SHIP2003 1344N amz-p,release-keys"
 
-BUILD_FINGERPRINT := Amazon/quartz/quartz:11/RS8338.3358N/0030132739716:user/amz-p,release-keys
+BUILD_FINGERPRINT := Amazon/roselite/roselite:16/SL16SHIP2003/1344N:user/amz-p,release-keys

@@ -53,6 +53,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     AmazonDAPOverlayQuartz \
     FrameworksResOverlayQuartz \
+    SettingsProviderOverlayQuartz \
     WifiResOverlayQuartz
 
 # Partitions
