@@ -54,6 +54,8 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libutils.so', 'libutils-v32.so'),
     'vendor/lib64/libmtkcam_grallocutils_mtk.so': blob_fixup()
         .fix_soname(),
+    'vendor/lib64/libmtkcam_stdutils.so': blob_fixup()
+        .add_needed('libutils_shim.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
