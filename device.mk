@@ -56,6 +56,7 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 PRODUCT_PACKAGES += \
     FrameworksResOverlayQuartz \
     SettingsProviderOverlayQuartz \
+    SystemUIOverlayQuartz \
     WifiResOverlayQuartz
 
 # Power
