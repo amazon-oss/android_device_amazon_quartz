@@ -13,6 +13,11 @@ PRODUCT_AAPT_PREF_CONFIG := mdpi
 # Dynamic Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
+# Rootdir
+PRODUCT_PACKAGES += \
+    fstab.mt8168 \
+    fstab.mt8168.ramdisk
+
 # Screen
 TARGET_SCREEN_HEIGHT := 1024
 TARGET_SCREEN_WIDTH := 600
