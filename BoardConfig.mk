@@ -8,6 +8,14 @@ DEVICE_PATH := device/amazon/quartz
 # Inherit from the common tree
 include device/amazon/mt8168-common/BoardConfigCommon.mk
 
+# Boot Image
+BOARD_BOOT_HEADER_VERSION := 2
+BOARD_DTB_OFFSET := 0x14000000
+BOARD_INCLUDE_DTB_IN_BOOTIMG := true
+
+BOARD_MKBOOTIMG_ARGS += --dtb_offset $(BOARD_DTB_OFFSET)
+BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
+
 # Partitions
 BOARD_PRODUCTIMAGE_MINIMAL_PARTITION_RESERVED_SIZE := true
 -include vendor/lineage/config/BoardConfigReservedSize.mk
