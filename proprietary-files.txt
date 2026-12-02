@@ -14,6 +14,14 @@ vendor/lib64/libkeymaster_portable.so:vendor/lib64/libkeymaster_portable-v30.so;
 vendor/lib64/libpuresoftkeymasterdevice.so:vendor/lib64/libpuresoftkeymasterdevice-v30.so;FIX_SONAME
 vendor/lib64/libsoft_attestation_cert.so:vendor/lib64/libsoft_attestation_cert-v30.so;FIX_SONAME
 
+# NVRAM
+vendor/lib/libcustom_nvram.so
+vendor/lib/libnvram.so
+vendor/lib/libnvram_platform.so
+vendor/lib64/libcustom_nvram.so
+vendor/lib64/libnvram.so
+vendor/lib64/libnvram_platform.so
+
 # TEE
 vendor/bin/rpmb_svc
 vendor/etc/init/rpmb_svc.rc
