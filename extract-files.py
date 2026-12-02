@@ -45,6 +45,16 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('android.hardware.audio.common@6.0-util.so', 'android.hardware.audio.common@6.0-util-v30.so')
         .replace_needed('libmedia_helper.so', 'libmedia_helper-v30.so')
         .replace_needed('libutils.so', 'libutils-v32.so'),
+    ('vendor/lib/libMtkOmxVdecEx.so', 'vendor/lib/libMtkOmxVenc.so'): blob_fixup()
+        .replace_needed('libui.so', 'libui-v30.so'),
+    ('vendor/lib/libmp4enc_sa.ca7.so', 'vendor/lib/libvc1dec_sa.ca7.so', 'vendor/lib/libvcodec_oal.so'): blob_fixup()
+        .clear_symbol_version('__aeabi_memclr')
+        .clear_symbol_version('__aeabi_memclr4')
+        .clear_symbol_version('__aeabi_memcpy')
+        .clear_symbol_version('__aeabi_memcpy4')
+        .clear_symbol_version('__aeabi_memmove')
+        .clear_symbol_version('__aeabi_memset')
+        .clear_symbol_version('__gnu_Unwind_Find_exidx'),
     ('vendor/lib/libnvram.so', 'vendor/lib64/libnvram.so'): blob_fixup()
         .add_needed('libbase_shim.so'),
     'vendor/lib64/hw/android.hardware.camera.provider@2.6-impl-mediatek.so': blob_fixup()

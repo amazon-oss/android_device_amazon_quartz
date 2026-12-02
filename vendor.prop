@@ -22,6 +22,9 @@ vendor.camera.mdp.dre.enable=0
 # Crypto
 ro.crypto.dm_default_key.options_format.version=2
 
+# Media
+vendor.mtk.vdec.waitkeyframeforplay=9
+
 # Volume steps
 ro.config.alarm_vol_steps=25
 ro.config.media_vol_steps=25

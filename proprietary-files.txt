@@ -342,6 +342,24 @@ vendor/lib64/libkeymaster_portable.so:vendor/lib64/libkeymaster_portable-v30.so;
 vendor/lib64/libpuresoftkeymasterdevice.so:vendor/lib64/libpuresoftkeymasterdevice-v30.so;FIX_SONAME
 vendor/lib64/libsoft_attestation_cert.so:vendor/lib64/libsoft_attestation_cert-v30.so;FIX_SONAME
 
+# Media
+vendor/bin/vpud
+vendor/etc/init/vpud.rc
+vendor/etc/media_codecs_mediatek_video.xml
+vendor/etc/media_codecs_performance.xml
+vendor/etc/mtk_omx_core.cfg
+vendor/lib/libMtkOmxCore.so
+vendor/lib/libMtkOmxVdecEx.so
+vendor/lib/libMtkOmxVenc.so
+vendor/lib/lib_uree_mtk_video_secure_al.so
+vendor/lib/libmp4enc_sa.ca7.so
+vendor/lib/libmtcloader.so
+vendor/lib/libvc1dec_sa.ca7.so
+vendor/lib/libvcodec_oal.so
+vendor/lib/libvcodec_utility.so
+vendor/lib/libvcodecdrv.so
+vendor/lib/libvpud_vcodec.so
+
 # NVRAM
 vendor/lib/libcustom_nvram.so
 vendor/lib/libnvram.so
