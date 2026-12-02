@@ -381,3 +381,6 @@ vendor/etc/init/rpmb_svc.rc
 # Touchscreen
 vendor/firmware/goodix9110_firmware.bin
 vendor/firmware/goodix_firmware.bin
+
+# WMT
+vendor/firmware/WMT_SOC.cfg
