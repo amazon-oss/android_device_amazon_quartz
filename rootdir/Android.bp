@@ -9,3 +9,10 @@ prebuilt_etc {
     vendor: true,
     ramdisk_available: true,
 }
+
+prebuilt_etc {
+    name: "init.quartz.rc",
+    src: "etc/init.quartz.rc",
+    sub_dir: "init",
+    vendor: true,
+}

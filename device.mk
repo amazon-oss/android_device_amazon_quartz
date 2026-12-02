@@ -19,7 +19,8 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 # Rootdir
 PRODUCT_PACKAGES += \
     fstab.mt8168 \
-    fstab.mt8168.ramdisk
+    fstab.mt8168.ramdisk \
+    init.quartz.rc
 
 # Screen
 TARGET_SCREEN_HEIGHT := 1024

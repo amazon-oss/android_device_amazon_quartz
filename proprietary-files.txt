@@ -4,6 +4,13 @@
 vendor/lib/lib_uree_mtk_modular_drm.so
 vendor/lib/liboemcrypto.so
 
+# Fuel gauge
+vendor/bin/fuelgauged
+vendor/bin/fuelgauged_nvram
+vendor/etc/init/fuelgauged_init.rc
+vendor/etc/init/fuelgauged_nvram_init.rc
+vendor/lib/libfgauge_gm30.so
+
 # Keymaster
 vendor/bin/hw/android.hardware.keymaster@4.0-service.mtee
 vendor/etc/init/android.hardware.keymaster@4.0-service.mtee.rc
