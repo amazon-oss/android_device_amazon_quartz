@@ -1,5 +1,9 @@
 # Unpinned blobs from Amazon/quartz/quartz:11/RS8338.3339N/0030132734720:user/amz-p,release-keys
 
+# Bluetooth
+vendor/lib64/libbluetooth_mtk.so
+vendor/lib64/libbt-vendor.so
+
 # DRM
 vendor/lib/lib_uree_mtk_modular_drm.so
 vendor/lib/liboemcrypto.so
