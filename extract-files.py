@@ -16,6 +16,8 @@ from extract_utils.main import (
 namespace_imports = [
     'device/amazon/mt8168-common',
     'device/amazon/quartz',
+    'hardware/amazon',
+    'hardware/mediatek',
     'vendor/amazon/mt8168-common',
 ]
 
