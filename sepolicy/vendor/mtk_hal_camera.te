@@ -1,0 +1,4 @@
+dontaudit mtk_hal_camera default_android_hwservice:hwservice_manager find;
+dontaudit mtk_hal_camera default_prop:file r_file_perms;
+
+r_dir_file(mtk_hal_camera, sysfs_dt_firmware_android)
