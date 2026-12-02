@@ -19,6 +19,9 @@ BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 # Display
 TARGET_SCREEN_DENSITY := 160
 
+# HIDL
+DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
+
 # Kernel
 BOARD_DTB_CFG := $(DEVICE_PATH)/kernel/dtb.cfg
 TARGET_KERNEL_DTB := mediatek/mt8168_dtbo.dtb
