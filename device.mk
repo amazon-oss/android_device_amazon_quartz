@@ -3,8 +3,16 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# AAPT
+PRODUCT_AAPT_CONFIG := normal
+PRODUCT_AAPT_PREF_CONFIG := mdpi
+
 # Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
+
+# Screen
+TARGET_SCREEN_HEIGHT := 1024
+TARGET_SCREEN_WIDTH := 600
 
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 30
