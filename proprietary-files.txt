@@ -1,5 +1,9 @@
 # Unpinned blobs from Amazon/quartz/quartz:11/RS8338.3339N/0030132734720:user/amz-p,release-keys
 
+# Keymaster
+vendor/bin/hw/android.hardware.keymaster@4.0-service.mtee
+vendor/etc/init/android.hardware.keymaster@4.0-service.mtee.rc
+
 # Keys
 vendor/etc/fstab.mount_keys.ro
 vendor/etc/fstab.mount_keys.rw
