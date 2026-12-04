@@ -317,6 +317,9 @@ vendor/lib64/vendor.mediatek.hardware.camera.postproc@1.0.so
 vendor/lib64/vendor.mediatek.hardware.camera.security@1.0.so
 vendor/lib64/vendor.mediatek.hardware.power@2.0.so
 
+# Connsys
+vendor/firmware/WMT_SOC.cfg
+
 # Dolby
 vendor/etc/dolby/dax-default.xml
 
