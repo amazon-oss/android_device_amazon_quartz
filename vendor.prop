@@ -1,3 +1,6 @@
+# Media
+vendor.mtk.vdec.waitkeyframeforplay=9
+
 # USB
 ro.vendor.usb.pid.adb=0x0638
 ro.vendor.usb.pid.mtp=0x0631
