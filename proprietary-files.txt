@@ -380,6 +380,10 @@ vendor/lib64/libksensor.so
 vendor/bin/rpmb_svc
 vendor/etc/init/rpmb_svc.rc
 
+# Thermal
+vendor/etc/.tp/thermal.conf
+vendor/etc/.tp/thermal.policy.conf
+
 # Touchscreen
 vendor/firmware/goodix9110_firmware.bin
 vendor/firmware/goodix_firmware.bin
