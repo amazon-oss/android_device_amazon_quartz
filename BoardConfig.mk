@@ -5,6 +5,9 @@
 
 DEVICE_PATH := device/amazon/quartz
 
+# Bootloader
+TARGET_BOOTLOADER_BOARD_NAME := quartz
+
 # Inherit from mt8168-common
 include device/amazon/mt8168-common/BoardConfigCommon.mk
 
