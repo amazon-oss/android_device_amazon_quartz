@@ -40,6 +40,9 @@ ifeq (,$(filter true, $(WITHOUT_RESERVED_SIZE) $(WITH_GMS)))
     BOARD_SYSTEMIMAGE_PARTITION_RESERVED_SIZE := 1073741824
 endif
 
+# Properties
+TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
+
 # Recovery
 TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/rootdir/etc/fstab.mt8168
 
