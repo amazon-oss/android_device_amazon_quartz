@@ -1,6 +1,10 @@
 # Audio
 ro.audio.monitorRotation=true
 
+# Dolby
+ro.vendor.dolby.device=sunstone
+ro.vendor.dolby.model=KFSNWI
+
 # Media
 vendor.mtk.vdec.waitkeyframeforplay=9
 

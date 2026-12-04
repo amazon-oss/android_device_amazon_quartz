@@ -165,6 +165,21 @@ vendor/lib/libmtkshifter_vendor.so
 vendor/lib/libspeech_enh_lib.so
 vendor/lib/vendor.mediatek.hardware.power@2.0.so
 
+# Dolby
+vendor/etc/dolby/dax-default.xml
+
+# Dolby - from sunstone-user 11 RS8319.1664N 0021508816896 amz-p,release-keys
+vendor/bin/hw/vendor.dolby.hardware.dms@2.0-service|06d9e54778a749676058ddc1960bb8b55b2f0cf0
+vendor/etc/init/vendor.dolby.hardware.dms@2.0-service.rc|29296ebfe89b2697fec573be73cc3757fd97bed6
+vendor/lib/libdapparamstorage.so|cbb1f9f8f6a2447c7ab10e4ff18efdcd55799255
+vendor/lib/soundfx/libswdap.so|6939f02c33a3b70cc2a74d2b4ad6c8eecbe8488b|9b2e1cad2e44f60781fbb54cbb9eb382df43fb1b
+vendor/lib/vendor.dolby.hardware.dms@2.0.so|6c63c8eaff184939a369c5616a3efea911cfa699
+vendor/lib64/libdapparamstorage.so|6a2be8785d06d8e12393620f48a7296351763d9f
+vendor/lib64/libdlbdsservice.so|2b70b2215beae20e5bbf397f5db2dba70aa7af8a
+vendor/lib64/soundfx/libswdap.so|bdc30d06e6e5c0de4501ccd252c86f8196fde0d1|c2b3d955d70f28888a6c6e7c9d60c59cb1781b61
+vendor/lib64/vendor.dolby.hardware.dms@2.0-impl.so|f2380d11e408f15ec35a3326eb495bae60dcd0e4
+vendor/lib64/vendor.dolby.hardware.dms@2.0.so|8985c5940d1a06de2571764c37bc613ce59103b6
+
 # DRM
 vendor/lib/lib_uree_mtk_modular_drm.so
 vendor/lib/liboemcrypto.so

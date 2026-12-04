@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: The LineageOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string-array name="dolby_profile_entries" translatable="false">
+        <item>Dynamic</item>
+        <item>Movie/Video</item>
+        <item>Music</item>
+        <item>Custom</item>
+    </string-array>
+
+    <string-array name="dolby_profile_summaries" translatable="false">
+        <item>Adapts to whatever is playing</item>
+        <item>Surround sound for movies and shows</item>
+        <item>Rich, balanced sound for music</item>
+        <item>Start from neutral and tune it your way</item>
+    </string-array>
+
+    <string-array name="dolby_profile_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
+    <string-array name="dolby_dialogue_entries" translatable="false">
+        <item>Off</item>
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+    </string-array>
+
+    <string-array name="dolby_dialogue_values" translatable="false">
+        <item>0</item>
+        <item>4</item>
+        <item>8</item>
+        <item>12</item>
+    </string-array>
+
+    <string-array name="dolby_ieq_values" translatable="false">
+        <item>0</item>
+        <item>2</item>
+        <item>3</item>
+        <item>1</item>
+    </string-array>
+</resources>
