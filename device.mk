@@ -51,7 +51,8 @@ PRODUCT_PACKAGES += \
 
 # Overlays
 PRODUCT_PACKAGES += \
-    AmazonDAPOverlayQuartz
+    AmazonDAPOverlayQuartz \
+    FrameworksResOverlayQuartz
 
 # Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
