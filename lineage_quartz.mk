@@ -18,3 +18,8 @@ PRODUCT_DEVICE := quartz
 PRODUCT_MANUFACTURER := Amazon
 PRODUCT_BRAND := Amazon
 PRODUCT_MODEL := Fire 7 (12th Generation)
+
+PRODUCT_BUILD_PROP_OVERRIDES += \
+    PRIVATE_BUILD_DESC="quartz-user 11 RS8338.3358N 0030132739584 amz-p,release-keys"
+
+BUILD_FINGERPRINT := Amazon/quartz/quartz:11/RS8338.3358N/0030132739716:user/amz-p,release-keys
