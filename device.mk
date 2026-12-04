@@ -31,6 +31,10 @@ PRODUCT_PACKAGES += \
 TARGET_SCREEN_HEIGHT := 1024
 TARGET_SCREEN_WIDTH := 600
 
+# Sensors
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.sensor.accelerometer.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.accelerometer.xml
+
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 30
 

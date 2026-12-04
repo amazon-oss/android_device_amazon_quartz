@@ -38,6 +38,12 @@ vendor/lib64/libcustom_nvram.so
 vendor/lib64/libnvram.so
 vendor/lib64/libnvram_platform.so
 
+# Sensors
+vendor/bin/hw/android.hardware.sensors@2.0-service-mediatek
+vendor/etc/init/android.hardware.sensors@2.0-service-mediatek.rc
+vendor/lib64/hw/sensors.mt8168.so
+vendor/lib64/libksensor.so
+
 # TEE
 vendor/bin/rpmb_svc
 vendor/etc/init/rpmb_svc.rc
